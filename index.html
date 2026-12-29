@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beglinted Studio — AI creative studio for interiors, fashion, product and video</title>
+<meta name="description" content="AI creative studio led by Olena Dvornikova: interior design visuals, fashion, jewelry, fragrance and product imagery, and video for brands.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://beglinted.com/">
+<meta property="og:title" content="Beglinted Studio — AI creative studio for interiors, fashion, product and video">
+<meta property="og:site_name" content="Beglinted Studio">
+<meta property="og:description" content="If you’re different, you can make a difference. AI creative studio led by Olena Dvornikova: interior design visuals, fashion, jewelry, fragrance and product imagery, and video for brands.">
+<meta property="og:image" content="https://beglinted.com/img/og-light.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Caveat:wght@500;600&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F3EE;--card:#FFFFFF;--line:#E6E1D8;--text:#141414;--muted:#77726A;--gold:#C4552D;--head:'Inter',sans-serif;--logo:'Cormorant Garamond',Georgia,serif;--hand:'Caveat',cursive;--mono:'Inter',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.muted{color:var(--muted)}
+h1,h2,h3,h4{font-family:var(--head);font-weight:600;letter-spacing:-.01em;line-height:1.15}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:28px}
+section{scroll-margin-top:80px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(245,243,238,.92);backdrop-filter:blur(10px)}
+.bar{display:flex;align-items:center;height:78px;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;line-height:1}.lt{display:flex;flex-direction:column}.lm{height:46px;width:auto}
+.lw{font-family:var(--logo);font-size:30px;font-weight:400;letter-spacing:.01em}
+.ls{font-size:9px;letter-spacing:.42em;margin-top:4px;padding-left:2px}
+.menu{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:2px;border-right:2px solid var(--gold);padding-right:14px}
+.menu a{color:var(--gold);font-weight:600;font-size:14px}
+.menu a:hover{color:var(--text)}
+.lang{display:flex;gap:10px}
+.lang button{font-size:11px;letter-spacing:.12em;color:var(--muted);padding:4px 0}
+.lang button[aria-pressed="true"]{color:var(--text);border-bottom:1px solid var(--text)}
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:5fr 7fr;align-items:center;gap:10px;padding-top:20px;padding-bottom:10px}
+.hero-art{width:100%;margin-right:-40px}
+.slogan{font-family:var(--hand);font-weight:600;font-size:clamp(40px,4.6vw,66px);line-height:1.02;transform:rotate(-4deg);transform-origin:left;margin-bottom:10px}
+.hero-h{font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);align-self:start;margin-top:26px;max-width:340px;line-height:1.7}
+.hero::after{content:"";grid-column:1/-1;height:1px;background:var(--text);opacity:.5;margin-top:40px}
+/* works */
+.niche{padding:30px 0 40px}
+.niche-head{margin-bottom:6px}
+.ncards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ncard{display:flex;flex-direction:column;text-align:left;background:var(--card);border:1px solid #F1E3D6;border-radius:14px;padding:12px 12px 16px;transition:box-shadow .25s,transform .25s;position:relative}
+.ncard:hover{box-shadow:0 12px 30px rgba(20,20,20,.07);transform:translateY(-2px)}
+.ncov{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:8px;background:#eee;position:relative}
+.ncov img,.ncov video{width:100%;height:100%;object-fit:cover}
+.nmeta{display:flex;flex-direction:column;gap:8px;padding:14px 2px 0}
+.nnum{display:none}
+.nname{font-size:18px;font-weight:600}
+.nsub{align-self:flex-start;font-size:10.5px;letter-spacing:.04em;text-transform:none;background:#FBEFE6;border-radius:5px;padding:3px 8px;color:#3a3a3a}
+.narr{position:absolute;right:16px;bottom:14px;font-size:22px;line-height:1}
+.nvid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-size:15px;padding-left:3px}
+/* prices */
+.how{padding:70px 40px 30px}
+.serv-lead{color:var(--muted);max-width:720px;margin:-14px 0 6px}
+.pkg-incl{color:var(--muted);font-size:14px;margin-bottom:28px}
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pkg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column}
+.pkg.feat{border-color:var(--gold)}
+.pkg-name{font-size:13px;font-weight:600;color:var(--gold)}
+.pkg-tag{color:var(--muted);font-size:14px;margin:6px 0 16px}
+.pkg ul{list-style:none;display:grid;gap:6px;margin-bottom:22px;font-size:15px}
+.pkg li::before{content:"— ";color:var(--muted)}
+.pkg-price{font-size:34px;font-weight:600;margin-top:auto;margin-bottom:16px}
+.btn,.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#1d1d1d;color:#fff;border-radius:999px;padding:11px 22px;font-size:13px;font-weight:600;letter-spacing:.04em}
+.btn:hover,.pill:hover{background:var(--gold)}
+.pmarket{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 28px;margin:18px 0}
+.pmarket h3{font-size:17px;margin-bottom:4px}.pmarket p{color:var(--muted);font-size:15px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pcol{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 28px}
+.pcol .eyebrow{color:var(--gold);font-weight:600;margin-bottom:8px}
+.prow{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+.prow:first-of-type{border-top:0}.prow h4{font-weight:400;font-size:15px}.prow b{font-weight:600;white-space:nowrap}
+.pnotes,.pterms{list-style:none;color:var(--muted);font-size:14px;margin-top:16px;display:grid;gap:4px}
+.pterms-h{margin-top:26px;font-weight:600}
+/* contacts */
+.closing{padding:70px 40px 60px;text-align:center}
+.closing .eyebrow{color:var(--gold);font-weight:600;margin-bottom:10px}
+.closing h2{max-width:760px;margin:0 auto 10px}
+.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 18px;max-width:980px;margin:34px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.brief label{display:flex;flex-direction:column;gap:6px}
+.brief label .mono{color:var(--muted);font-size:10.5px}
+.brief input,.brief select,.brief textarea{font:inherit;font-size:15px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;outline:none}
+.brief input:focus,.brief select:focus,.brief textarea:focus{border-color:var(--gold)}
+.brief .err{border-color:#c0392b}
+.brief select.hl{box-shadow:0 0 0 3px rgba(184,145,79,.35)}
+.wide{grid-column:1/-1}.brief-actions{display:flex;justify-content:flex-end}
+.ccards{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:980px;margin:18px auto 0;text-align:left}
+.ccard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+.ccard h3{font-size:17px;margin:16px 0 4px}.ccard p{color:#444;font-size:14px;margin-bottom:16px}
+footer{padding:28px 0 40px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fs{font-family:var(--hand);font-size:22px;color:var(--text)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(245,243,238,.97);display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}.lb [hidden]{display:none!important}
+.lb img,.lb .lbv{max-width:86vw;max-height:84vh;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.12)}
+.lb .x{position:absolute;top:14px;right:22px;font-size:34px}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:#fff;border:1px solid var(--line);font-size:18px}
+.lb .nav:hover{border-color:var(--gold);color:var(--gold)}
+.lb .prev{left:22px}.lb .next{right:22px}
+.lb .cap{position:absolute;top:24px;left:26px;right:80px;color:var(--gold);font-weight:600}
+.lb .count{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:var(--muted)}
+.pv[hidden]{display:none}
+@media(max-width:1000px){.ncards{grid-template-columns:repeat(2,1fr)}.pkgs{grid-template-columns:1fr}.brief{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.wrap,.how,.closing{padding-left:18px;padding-right:18px}.bar{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:10px;gap:10px}.lang{margin-left:auto}.menu{order:3;width:100%;flex-direction:row;justify-content:space-between;border-right:0;border-top:1px solid var(--gold);padding:8px 0 0;margin:0}.hero{padding-top:30px}.lw{font-size:25px}.menu a{font-size:13px}.ncards{gap:12px}.ncard{padding:8px 8px 12px;border-radius:12px}.nname{font-size:15px}.narr{right:10px;bottom:10px;font-size:18px}.pgrid,.ccards,.brief{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.slogan{font-size:40px}.hero-art{margin:0 -18px 0 0;width:calc(100% + 18px)}.hero-h{margin-top:14px}.lb .nav{top:auto;bottom:14px;transform:none;width:42px;height:42px}.lb .cap{font-size:10px}}
+
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:30px;flex-wrap:wrap}
+.desc{color:var(--muted)}
+.arch{padding-top:30px;padding-bottom:30px}
+.acards{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
+.acards .acard:first-child{grid-row:span 2}
+.acard{background:var(--card);border:1px solid #F1E3D6;border-radius:14px;padding:14px 14px 18px;display:flex;flex-direction:column;position:relative}
+.acov{flex:1;min-height:260px;border-radius:8px;background:#ECE8E0;display:flex;align-items:center;justify-content:center}
+.acards .acard:first-child .acov{min-height:560px}
+.acard h3{font-size:20px;margin:16px 0 8px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tag{font-size:11px;background:#FBEFE6;border-radius:5px;padding:3px 8px}.tag.tg{background:#EAF4EE}
+.vp{font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center}.vp span[aria-hidden]{font-size:22px}
+.ph-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9a9388;border:1px dashed #bdb5a8;border-radius:8px;padding:10px 16px}
+.ch{font-size:clamp(30px,3.4vw,42px);text-transform:uppercase;letter-spacing:.02em;margin-bottom:26px}
+.me{display:flex;flex-direction:column;align-items:center;margin-bottom:10px}
+.me-photo{width:min(380px,80vw);aspect-ratio:4/5;border-radius:10px;background:#E7E3DB;display:flex;align-items:center;justify-content:center;filter:grayscale(1)}
+.me-name{display:flex;flex-direction:column;align-items:center;margin-top:-34px;position:relative}
+.me-n{font-family:var(--hand);font-size:clamp(40px,4.6vw,58px);font-weight:600;line-height:1;transform:rotate(-3deg)}
+.me-r{font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.ccards.c3{grid-template-columns:repeat(3,1fr);max-width:1160px}
+.phv{color:#9a9388;border-bottom:1px dashed #bdb5a8}
+@media(max-width:1000px){.ccards.c3{grid-template-columns:1fr}.acards{grid-template-columns:1fr}.acards .acard:first-child{grid-row:auto}.acards .acard:first-child .acov{min-height:320px}}
+
+.ncard.big{grid-column:span 2}.acard-n .ncov{flex:1;display:flex;align-items:center;justify-content:center;background:#EDE9E1;aspect-ratio:auto;height:100%;min-height:260px}
+@media(max-width:640px){.ncard.big{grid-column:1/-1}.acard-n .ph-label{font-size:10px;padding:8px 10px}}
+.slogan2{font-family:"Cormorant Garamond",serif;font-weight:400;font-style:italic;font-size:clamp(34px,4.2vw,60px);line-height:1.08;letter-spacing:-.01em}
+.hero .hero-h{margin-top:22px}
+.hA{display:block;text-align:center;padding-top:10px}.hA .hero-art{width:100%;max-width:1150px;margin:0 auto;display:block;aspect-ratio:16/8;object-fit:cover;object-position:42% 50%}.hA .hero-t{margin-top:0}.hA .hero-h{margin-left:auto;margin-right:auto;max-width:520px}.hA::after{display:block;margin-top:46px}
+.hB{grid-template-columns:4fr 8fr}.hB .hero-art{margin-right:-40px}
+@media(max-width:640px){.hA .hero-art{aspect-ratio:4/3;object-position:38% 50%}.hA .hero-t{margin-top:0}.hB{grid-template-columns:1fr}.hB .hero-art{margin-right:0}}
+html{scroll-behavior:smooth}section,[id]{scroll-margin-top:96px}
+.lm{height:44px}
+.menu{flex-direction:row;align-items:center;gap:26px;border-right:0;padding-right:0}
+.lang{border-left:1px solid var(--gold);padding-left:18px}
+.ncards{grid-template-columns:repeat(2,1fr);gap:22px}
+@media(max-width:640px){.bar{flex-wrap:nowrap;height:64px;padding-top:0;padding-bottom:0;gap:12px}.lm{height:34px}.lw{font-size:21px}.ls{font-size:8px}.menu{order:0;width:auto;margin-left:auto;border-top:0;padding:0;gap:14px;justify-content:flex-end}.menu a{font-size:13px}.lang{margin-left:0;padding-left:10px;gap:6px}section,[id]{scroll-margin-top:72px}.ncards{gap:12px}}
+.acard-n .ncov{flex:none;aspect-ratio:4/5;height:auto;min-height:0}
+@media(max-width:640px){.ncards{grid-template-columns:1fr;gap:16px}}
+.ba-badge{position:absolute;left:10px;bottom:10px;background:rgba(246,244,239,.92);color:var(--gold);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.lb .cmp{position:relative;height:min(84vh,107vw);aspect-ratio:4/5;border-radius:8px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.12);--p:50%;touch-action:none}
+.lb .cmp img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border-radius:0;box-shadow:none}
+.lb .cb{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.lb .ch{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.lb .ch span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#fff;color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.lb .cr{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.lb .ctag{position:absolute;top:12px;background:rgba(29,27,25,.6);color:#fff;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;pointer-events:none}
+.lb .cl{left:12px}.lb .crr{right:12px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hC{display:block;padding-top:0}.hC::after{display:block;margin-top:34px}
+.hc{position:relative;container-type:inline-size}
+.hC .hero-art{display:block;width:100%;aspect-ratio:16/8.4;object-fit:cover;object-position:46% 40%;margin:0}
+.hslog{position:absolute;left:9%;top:9%;margin:0;font-family:"Gochi Hand",var(--hand);text-transform:uppercase;font-size:3.5cqw;line-height:1.06;letter-spacing:.04em;color:var(--text);transform:rotate(-5deg);transform-origin:left top;display:flex;flex-direction:column}
+.hslog span:nth-child(2){padding-left:1.4em}.hslog span:nth-child(3){padding-left:.6em;color:var(--gold)}
+/* works grid like a studio portfolio: wide + narrow, alternating */
+#works-grid{container-type:inline-size}
+.ncards{grid-template-columns:repeat(5,1fr);gap:18px}
+.ncards>.ncard{grid-column:span 2;padding:16px 16px 18px;border:1px solid #F3E4D9;border-radius:16px}
+.ncards>.ncard:nth-child(4n+1),.ncards>.ncard:nth-child(4n+4){grid-column:span 3}
+.ncards>.ncard .ncov{aspect-ratio:auto;height:40cqw;border-radius:10px}
+.ncards>.ncard .ncov img{object-position:50% 38%}
+.nmeta{gap:10px;padding-top:18px}
+.nname{font-size:22px;font-weight:600;letter-spacing:-.01em}
+.nsub{font-size:11px;font-weight:500;padding:4px 9px;border-radius:6px}
+.nfoot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:12px}
+.nview{font-size:12px;font-weight:500}
+.ncard .narr{position:static;font-size:30px;font-weight:300;line-height:.8}
+@media(max-width:1000px){.ncards{grid-template-columns:repeat(5,1fr)}.ncards>.ncard .ncov{height:46cqw}.nname{font-size:19px}}
+@media(max-width:640px){.ncards{grid-template-columns:1fr;gap:16px}.ncards>.ncard,.ncards>.ncard:nth-child(4n+1),.ncards>.ncard:nth-child(4n+4){grid-column:auto}.ncards>.ncard .ncov{height:auto;aspect-ratio:4/5}
+.hC .hero-art{aspect-ratio:4/5;object-position:47% 50%}.hslog{font-size:6.4cqw;left:3%;top:30px}.hC .hero-art{margin-top:62px}}
+#works-grid{padding-top:30px}
+@media(min-width:641px){.wrap{max-width:1440px;padding-left:50px;padding-right:50px}
+.hC .hero-art{aspect-ratio:16/8.6}.hslog{font-size:3.3cqw;left:13%;top:7%}
+.nname{font-size:26px}.ncard .narr{font-size:38px}.nview{font-size:13px}.nsub{font-size:12px}}
+@media(min-width:641px) and (max-width:1000px){.wrap{padding-left:28px;padding-right:28px}.nname{font-size:20px}.ncard .narr{font-size:30px}}
+.hC .hero-art{aspect-ratio:1718/821;object-fit:contain;object-position:50% 50%}
+@media(min-width:641px){.hslog{left:2%;top:7%;font-size:3.2cqw}.hC .hero-art{margin-top:20px}}
+@media(max-width:640px){.hC .hero-art{aspect-ratio:864/670;margin-top:100px}.hslog{top:34px;left:2%;font-size:6.6cqw}}
+.me-photo{object-fit:cover;filter:none;display:block;height:auto}.me-name{margin-top:22px}
+.me-full{width:min(340px,70vw);aspect-ratio:auto;border-radius:0;background:none}
+.me2{position:relative;container-type:inline-size;max-width:1160px;margin:0 auto 10px}
+.me2-art{display:block;width:100%;aspect-ratio:1450/803;height:auto;border-bottom:1px solid var(--text)}
+.me2-sig{left:8%;top:34%;font-size:4.4cqw}.me2-sig span:nth-child(2){padding-left:1.2em;color:var(--gold);font-size:.62em;margin-top:.3em}
+@media(max-width:640px){.me2-art{aspect-ratio:900/1004;margin-top:70px}.me2-sig{left:2%;top:0;font-size:8.6cqw}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Beglinted Studio", "url": "https://beglinted.com/", "image": "https://beglinted.com/img/og-light.jpg", "logo": "https://beglinted.com/img/logo-b.png", "description": "Beglinted Studio is an AI creative studio led by AI creative director Olena Dvornikova. We create interior design visuals, fashion, jewelry, fragrance and product imagery, and video for brands. We work remotely with clients worldwide.", "slogan": "If you're different, you can make a difference.", "email": "contact@beglinted.com", "sameAs": ["https://www.instagram.com/beglinted_studio"], "areaServed": ["Spain", "Europe", "Worldwide"], "knowsLanguage": ["en", "es", "uk", "de", "ru"], "founder": {"@type": "Person", "name": "Olena Dvornikova", "jobTitle": "AI Creative Director", "image": "https://beglinted.com/img/olena-dvornikova.webp"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "AI creative services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Interior design visuals", "description": "Photorealistic interior design concepts for real rooms."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fashion and jewelry", "description": "Campaign imagery with one consistent AI model across the whole series."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fragrance and product", "description": "Product and still-life imagery that keeps the real product accurate."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video", "description": "Short brand, product and food videos."}}]}}</script>
+</head>
+<body id="top">
+<header>
+ <div class="wrap bar">
+  <a href="#top" class="logo" aria-label="Beglinted Studio"><img class="lm" src="img/logo-b.png" alt=""><span class="lt"><span class="lw">beglinted</span><span class="ls">STUDIO</span></span></a>
+  <nav class="menu" id="menu">
+   <a href="#works"><span data-en="Works" data-es="Trabajos">Works</span></a>
+   <a href="#contacts"><span data-en="Contact" data-es="Contacto">Contact</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="es" aria-pressed="false">ES</button></div>
+ </div>
+</header>
+
+<main>
+<section id="about" class="hero hC wrap"><div class="hc"><picture><source media="(max-width:640px)" srcset="img/hero-doors-m.webp"><img class="hero-art" src="img/hero-doors.webp" alt="A row of identical drawn arched doors; one is open into a real kitchen" fetchpriority="high"></picture><p class="hslog" aria-label="If you’re different, you can make a difference."><span>If you’re different,</span><span>you can make</span><span>a difference</span></p></div><h1 class="hero-h sr"><span data-en="AI creative studio for interiors, fashion, product and video" data-es="Estudio creativo con IA de interiorismo, moda, producto y vídeo">AI creative studio for interiors, fashion, product and video</span></h1></section>
+
+
+
+<div class="wrap"><div id="works" class="works-anchor"></div><section class="niche works" id="works-grid">
+ <div class="niche-head reveal sr"><h2><span data-en="Works" data-es="Trabajos">Works</span></h2></div>
+ <div class="ncards"><button class="ncard reveal" id="int-m" type="button" data-series="int-m"><span class="ncov"><img src="img/int-m-2-s.webp" alt="Living room after redesign: modern interior with walnut, olive green and terracotta accents" loading="lazy" decoding="async"></span><span class="nmeta"><span class="nnum mono">01</span><span class="nname"><span data-en="Oliva" data-es="Oliva">Oliva</span></span><span class="nsub mono"><span data-en="Interior design · 4 rooms" data-es="Interiorismo · 4 estancias">Interior design · 4 rooms</span></span></span><span class="nfoot"><span class="nview"><span data-en="View project" data-es="Ver proyecto">View project</span></span><span class="narr" aria-hidden="true">↗</span></span></button><button class="ncard reveal" id="fashion" type="button" data-series="fashion"><span class="ncov"><img src="img/blackdress-2-s.webp" alt="Model in a black dress looking back over her shoulder by a tall panelled door" loading="lazy" decoding="async"></span><span class="nmeta"><span class="nnum mono">02</span><span class="nname"><span data-en="Fashion" data-es="Moda">Fashion</span></span><span class="nsub mono"><span data-en="5 frames" data-es="5 imágenes">5 frames</span></span></span><span class="nfoot"><span class="nview"><span data-en="View project" data-es="Ver proyecto">View project</span></span><span class="narr" aria-hidden="true">↗</span></span></button><button class="ncard reveal" id="jewelry" type="button" data-series="jewelry"><span class="ncov"><img src="img/jewelry-2-s.webp" alt="Close-up of a model touching her cheek, diamond ring in focus" loading="lazy" decoding="async"></span><span class="nmeta"><span class="nnum mono">03</span><span class="nname"><span data-en="Jewelry" data-es="Joyería">Jewelry</span></span><span class="nsub mono"><span data-en="5 frames" data-es="5 imágenes">5 frames</span></span></span><span class="nfoot"><span class="nview"><span data-en="View project" data-es="Ver proyecto">View project</span></span><span class="narr" aria-hidden="true">↗</span></span></button><button class="ncard reveal" id="int-c" type="button" data-series="int-c"><span class="ncov"><img src="img/int-c-3-s.webp" alt="Kitchen after redesign: classic interior with burgundy panelling, navy accents and dark wood" loading="lazy" decoding="async"></span><span class="nmeta"><span class="nnum mono">04</span><span class="nname"><span data-en="Elia" data-es="Elia">Elia</span></span><span class="nsub mono"><span data-en="Interior design · 4 rooms" data-es="Interiorismo · 4 estancias">Interior design · 4 rooms</span></span></span><span class="nfoot"><span class="nview"><span data-en="View project" data-es="Ver proyecto">View project</span></span><span class="narr" aria-hidden="true">↗</span></span></button><button class="ncard reveal" id="product" type="button" data-series="product"><span class="ncov"><img src="img/fragrance-still-1-s.webp" alt="Perfume bottle on a chessboard next to a fallen black king" loading="lazy" decoding="async"></span><span class="nmeta"><span class="nnum mono">05</span><span class="nname"><span data-en="Product" data-es="Producto">Product</span></span><span class="nsub mono"><span data-en="10 frames" data-es="10 imágenes">10 frames</span></span></span><span class="nfoot"><span class="nview"><span data-en="View project" data-es="Ver proyecto">View project</span></span><span class="narr" aria-hidden="true">↗</span></span></button><button class="ncard nvid reveal" id="video" type="button" data-series="video"><span class="ncov"><video src="video/v2.mp4" poster="video/v2-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="play" aria-hidden="true">▶</span></span><span class="nmeta"><span class="nnum mono">06</span><span class="nname"><span data-en="Video" data-es="Vídeo">Video</span></span><span class="nsub mono"><span data-en="6 clips" data-es="6 clips">6 clips</span></span></span><span class="nfoot"><span class="nview"><span data-en="View project" data-es="Ver proyecto">View project</span></span><span class="narr" aria-hidden="true">↗</span></span></button></div>
+</section>
+
+
+</div>
+
+
+<section class="closing wrap" id="contacts">
+ <h2 class="ch sr"><span data-en="Contact" data-es="Contacto">Contact</span></h2>
+ <div class="me2"><picture><source media="(max-width:640px)" srcset="img/contact-me-m.webp"><img class="me2-art" src="img/contact-me.webp" alt="Olena Dvornikova in a black dotted dress, black and white portrait" loading="lazy" decoding="async"></picture><p class="hslog me2-sig"><span>Olena Dvornikova</span><span>AI Creative Director</span></p></div>
+ <div class="ccards c3"><div class="ccard"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 20l1.3-3.9A8 8 0 1 1 7.9 19.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><h3>WhatsApp</h3><p><span data-en="Tell us about your project." data-es="Cuéntanos tu proyecto.">Tell us about your project.</span></p><a class="pill wa" href="#"><span data-en="Write" data-es="Escribir">Write</span></a></div><div class="ccard"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 6l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><h3>Email</h3><p>contact@beglinted.com</p><a class="pill" href="mailto:contact@beglinted.com"><span data-en="Write" data-es="Escribir">Write</span></a></div><div class="ccard"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg><h3>Instagram</h3><p>@beglinted_studio</p><a class="pill" href="https://www.instagram.com/beglinted_studio" target="_blank" rel="noopener"><span data-en="Open" data-es="Abrir">Open</span></a></div></div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Beglinted Studio</span><span class="fs">If you're different, you can make a difference.</span></div></footer>
+
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle" hidden>
+ <div class="pv-bar"><div><span class="mono pn" id="pvNiche"></span><h2 class="pv-title" id="pvTitle"></h2></div><button class="pv-x" id="pvX" aria-label="Close">×</button></div>
+ <div class="pv-body" id="pvBody"></div>
+ <div class="pv-foot"><p data-en="Want a series like this for your brand?" data-es="¿Quieres una serie así para tu marca?">Want a series like this for your brand?</p><a class="btn" id="pvCta" href="#contacts"><span data-en="Write to us" data-es="Escríbenos">Write to us</span> <span aria-hidden="true">→</span></a><a class="pv-next" id="pvNext" href="#"></a></div>
+</div>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><div class="cmp" hidden><img class="ca" alt=""><div class="cb"><img class="cbi" alt=""></div><div class="ch" aria-hidden="true"><span>‹ ›</span></div><input class="cr" type="range" min="0" max="100" value="50" aria-label="Before / after"><span class="ctag cl" data-en="Before" data-es="Antes">Before</span><span class="ctag crr" data-en="After" data-es="Después">After</span></div>
+ <button class="x" aria-label="Close">×</button>
+ <button class="nav prev" aria-label="Previous">←</button>
+ <img alt="Enlarged work">
+ <video class="lbv" controls playsinline loop hidden></video>
+ <button class="nav next" aria-label="Next">→</button>
+ <div class="cap mono"></div>
+ <div class="count mono"></div>
+</div>
+
+<script>
+const LB={"int-c": [{"src": "img/int-c-3-hd.webp", "r": {"en": "Kitchen", "es": "Cocina"}, "alt": "Kitchen after redesign: classic interior with burgundy panelling, navy accents and dark wood"}, {"src": "img/int-c-2-hd.webp", "r": {"en": "Living room", "es": "Salón"}, "alt": "Living room after redesign: classic interior with burgundy panelling, navy accents and dark wood"}, {"src": "img/int-c-4-hd.webp", "r": {"en": "Bedroom", "es": "Dormitorio"}, "alt": "Bedroom after redesign: classic interior with burgundy panelling, navy accents and dark wood"}, {"src": "img/int-c-1-hd.webp", "r": {"en": "Hallway and bathroom", "es": "Pasillo y baño"}, "alt": "Hallway and bathroom after redesign: classic interior with burgundy panelling, navy accents and dark wood"}], "int-m": [{"src": "img/int-m-2-hd.webp", "r": {"en": "Living room", "es": "Salón"}, "alt": "Living room after redesign: modern interior with walnut, olive green and terracotta accents"}, {"src": "img/int-m-4-hd.webp", "r": {"en": "Bedroom", "es": "Dormitorio"}, "alt": "Bedroom after redesign: modern interior with walnut, olive green and terracotta accents"}, {"src": "img/int-m-3-hd.webp", "r": {"en": "Kitchen", "es": "Cocina"}, "alt": "Kitchen after redesign: modern interior with walnut, olive green and terracotta accents"}, {"src": "img/int-m-1-hd.webp", "r": {"en": "Hallway and bathroom", "es": "Pasillo y baño"}, "alt": "Hallway and bathroom after redesign: modern interior with walnut, olive green and terracotta accents"}], "fashion": [{"src": "img/blackdress-2-hd.webp", "alt": "Model in a black dress looking back over her shoulder by a tall panelled door"}, {"src": "img/blackdress-1-hd.webp", "alt": "Model in a black long-sleeve mini dress walking through a sunlit château hall, holding a clutch"}, {"src": "img/blackdress-4-hd.webp", "alt": "Close-up portrait of a model in a black crew-neck dress with light across her face"}, {"src": "img/blackdress-3-hd.webp", "alt": "Model in a black dress touching her hair in slatted sunlight"}, {"src": "img/blackdress-5-hd.webp", "alt": "Legs in black slingback heels and a black clutch on a terracotta floor"}], "jewelry": [{"src": "img/jewelry-5-hd.webp", "alt": "Hand with a ring resting on the lapel of a black blazer"}, {"src": "img/jewelry-1-hd.webp", "alt": "Blonde model in a black suit sitting on a chair, wearing a ring"}, {"src": "img/jewelry-2-hd.webp", "alt": "Close-up of a model touching her cheek, diamond ring in focus"}, {"src": "img/jewelry-3-hd.webp", "alt": "Model with a hand in her hair, ring on her finger"}, {"src": "img/jewelry-4-hd.webp", "alt": "Interlaced hands with a diamond ring"}], "product": [{"src": "img/fragrance-still-1-hd.webp", "alt": "Perfume bottle on a chessboard next to a fallen black king", "t": "fragrance"}, {"src": "img/fragrance-still-2-hd.webp", "alt": "Perfume bottle and a white pawn on a glossy chessboard", "t": "fragrance"}, {"src": "img/fragrance-still-4-hd.webp", "alt": "Close-up of an orange perfume cap with a logo", "t": "fragrance"}, {"src": "img/fragrance-model-1-hd.webp", "alt": "Man in a white shirt holding a perfume bottle", "t": "fragrance"}, {"src": "img/fragrance-model-5-hd.webp", "alt": "Man playing chess with a perfume bottle on the board", "t": "fragrance"}, {"src": "img/fashion-3-hd.webp", "alt": "Man walking towards the camera in light snow"}, {"src": "img/product-1-hd.webp", "alt": "Black and red leather belt coiled on a cream background"}, {"src": "img/product-3-hd.webp", "alt": "Macro of a polished silver buckle and red leather"}, {"src": "img/product-4-hd.webp", "alt": "Belt on a black leather folio with a pen and envelopes"}, {"src": "img/fashion-6-hd.webp", "alt": "Detail of a silver belt buckle on navy trousers"}], "video": [{"v": "video/v6.mp4", "poster": "video/v6-poster.jpg", "src": "", "alt": "Model in a black long-sleeve dress walking through a sunlit château hall"}, {"v": "video/v2.mp4", "poster": "video/v2-poster.jpg", "src": "", "alt": "Black leather bag on a bright magenta background"}, {"v": "video/v5.mp4", "poster": "video/v5-poster.jpg", "src": "", "alt": "Model in navy lace lingerie and a silk robe in a room with a gilded mirror"}, {"v": "video/v9.mp4", "poster": "video/v9-poster.jpg", "src": "", "alt": "Tuna tartare with avocado and crispy wonton on a turquoise plate, cooking process"}, {"v": "video/v8.mp4", "poster": "video/v8-poster.jpg", "src": "", "alt": "Pistachio sweets in green foil wrappers on a plum velvet background"}, {"v": "video/v7.mp4", "poster": "video/v7-poster.jpg", "src": "", "alt": "Living room taking shape: herringbone floor, olive walls, sofa and terracotta armchair appear"}]};
+const LBT={"int-c": {"en": "Interior design: Elia", "es": "Interiorismo: Elia", "nc": 1}, "int-m": {"en": "Interior design: Oliva", "es": "Interiorismo: Oliva", "nc": 1}, "video": {"en": "Video", "es": "Vídeo", "uk": "Відео"}, "fashion": {"en": "Saint Laurent: black dress in the château", "es": "Saint Laurent: vestido negro en el château", "uk": "Saint Laurent: чорна сукня в шато"}, "jewelry": {"en": "A ring and a black suit", "es": "Un anillo y un traje negro", "uk": "Каблучка і чорний костюм"}, "fragrance": {"en": "Morning Chess: a fragrance campaign", "es": "Morning Chess: campaña de perfume", "uk": "Morning Chess: парфумна кампанія"}, "product": {"en": "Montblanc: a leather belt campaign", "es": "Montblanc: campaña de cinturón de piel", "uk": "Montblanc: кампанія шкіряного ременя"}};
+const PROJ={};
+(function(){
+ // language
+ function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-'+l+']').forEach(e=>{e.textContent=e.getAttribute('data-'+l)});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  try{localStorage.setItem('lang',l)}catch(e){}
+ }
+ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+ let saved='en';try{saved=localStorage.getItem('lang')||'en'}catch(e){}
+ if(saved==='es')setLang(saved);
+ // mobile menu
+ const burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+ if(burger)burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+ 
+ // hero strip: duplicate for seamless loop
+ const st=document.querySelector('.hero-track');if(st){
+ const n0=st.children.length; st.innerHTML=st.innerHTML.repeat(2); st.querySelectorAll('.reel').forEach((r,i)=>{if(i>=n0)r.setAttribute('aria-hidden','true')})}
+ // ribbon arrows
+ document.querySelectorAll('.series').forEach(s=>{const tr=s.querySelector('.track');
+  s.querySelectorAll('.arr').forEach(b=>b.addEventListener('click',()=>tr.scrollBy({left:+b.dataset.dir*tr.clientWidth*.8,behavior:'smooth'})))});
+ // more collections
+ function showMore(m,b){m.hidden=false;if(b)b.setAttribute('aria-expanded','true');m.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'))}
+ document.querySelectorAll('.more-btn').forEach(b=>b.addEventListener('click',()=>{const m=document.getElementById(b.dataset.more);if(m.hidden){showMore(m,b);setTimeout(()=>m.firstElementChild.scrollIntoView({behavior:'smooth',block:'start'}),60)}else{m.hidden=true;b.setAttribute('aria-expanded','false');b.closest('.niche').scrollIntoView({behavior:'smooth'})}}));
+ function openS(){const h=location.hash;if(!h.startsWith('#s-'))return;const el=document.getElementById(h.slice(1));if(!el)return;const m=el.closest('.more');if(m&&m.hidden)showMore(m,document.querySelector('[data-more="'+m.id+'"]'));el.classList.add('in');setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),60)}
+ window.addEventListener('hashchange',openS);openS();
+ // lightbox
+ const lb=document.querySelector('.lb'),img=lb.querySelector(':scope>img'),cnt=lb.querySelector('.count');
+ let cur=null,idx=0,last=null;
+ const cap=lb.querySelector('.cap'),PCN={en:'Personal concept',es:'Concepto propio',uk:'Авторський концепт'};
+ const lbv=lb.querySelector('.lbv');const cmp=lb.querySelector('.cmp'),cr=cmp.querySelector('.cr');cr.addEventListener('input',()=>cmp.style.setProperty('--p',cr.value+'%'));
+ function show(){const it=LB[cur][idx];const l0=document.documentElement.lang||"en";if(it.b){lbv.pause();lbv.hidden=true;lbv.removeAttribute("src");img.hidden=true;cmp.hidden=false;cmp.querySelector(".ca").src=it.src;cmp.querySelector(".ca").alt=it.alt;cmp.querySelector(".cbi").src=it.b;cmp.querySelector(".cbi").alt=(it.r?it.r[l0]||it.r.en:"")+" before";cr.value=50;cmp.style.setProperty("--p","50%")}else{cmp.hidden=true}if(it.b){}else if(it.v){img.hidden=true;img.removeAttribute('src');lbv.hidden=false;lbv.poster=it.poster;lbv.src=it.v;lbv.muted=false;const pp=lbv.play();if(pp&&pp.catch)pp.catch(()=>{lbv.muted=true;lbv.play().catch(()=>{})})}else{lbv.pause();lbv.hidden=true;lbv.removeAttribute('src');img.hidden=false;img.src=it.src;img.alt=it.alt}cnt.textContent=(idx+1)+' / '+LB[cur].length;lb.querySelectorAll('.nav').forEach(b=>b.style.visibility=LB[cur].length>1?'':'hidden');const l=document.documentElement.lang||'en';const T=LBT[it.t||cur];cap.textContent=T?(T[l]||T.en)+' · '+(it.r?(it.r[l]||it.r.en):PCN[l]):'';const nx=LB[cur][(idx+1)%LB[cur].length];if(nx&&nx.src){const p=new Image();p.src=nx.src}}
+ function open(s,i){cur=s;idx=i;last=document.activeElement;show();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+ function close(){lbv.pause();lbv.removeAttribute('src');lbv.hidden=true;img.hidden=false;lb.classList.remove('open');document.body.style.overflow=document.getElementById('pv').hidden?'':'hidden';img.src='';if(last)last.focus()}
+ function step(d){const n=LB[cur].length;idx=(idx+d+n)%n;show()}
+ document.querySelectorAll('.ncard').forEach(f=>f.addEventListener('click',()=>open(f.dataset.series,0)));
+ document.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.open,0)}));
+ lb.querySelector('.x').onclick=close;lb.querySelector('.prev').onclick=()=>step(-1);lb.querySelector('.next').onclick=()=>step(1);
+ lb.addEventListener('click',e=>{if(e.target===lb)close()});
+ document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape'){close();e.stopImmediatePropagation()}if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+ let sx=null;lb.addEventListener('touchstart',e=>{sx=e.target.closest('.cmp')?null:e.touches[0].clientX},{passive:true});
+ lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?1:-1);sx=null});
+
+ // ---- studio grid: filter ----
+ const chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.proj'),notes=document.querySelectorAll('.fnote');
+ function filt(f){chips.forEach(c=>c.classList.toggle('on',c.dataset.f===f));cards.forEach(c=>c.hidden=!(f==='all'||c.dataset.niche===f));notes.forEach(n=>n.hidden=n.dataset.for!==f)}
+ chips.forEach(c=>c.addEventListener('click',()=>filt(c.dataset.f)));
+ document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>filt(a.dataset.filter)));
+ // ---- project view ----
+ const pv=document.getElementById('pv'),pvB=document.getElementById('pvBody'),pvT=document.getElementById('pvTitle'),pvN=document.getElementById('pvNiche'),pvNext=document.getElementById('pvNext');
+ const keys=Object.keys(PROJ);let pvLast=null;
+ const L=()=>document.documentElement.lang||'en';
+ const NN={};document.querySelectorAll('.chip[data-f]').forEach(c=>{NN[c.dataset.f]=c});
+ const TX={next:{en:'Next project',es:'Siguiente proyecto'},frames:{en:'frames',es:'imágenes'}};
+ function openP(k){const p=PROJ[k];if(!p)return;if(pv.hidden)pvLast=document.activeElement;
+  const l=L();pvT.textContent=p.t[l]||p.t.en;const nc=NN[p.n];pvN.textContent=nc?nc.textContent:'';
+  let h='';if(p.v)h+='<video src="'+p.v.src+'" poster="'+p.v.poster+'" controls playsinline muted loop autoplay preload="metadata"></video>';
+  p.f.forEach((f,i)=>{h+='<img src="'+f.src+'" alt="'+f.alt.replace(/"/g,'&quot;')+'" data-i="'+i+'"'+(i>1?' loading="lazy"':'')+' decoding="async">'});
+  pvB.innerHTML=h;LB[k]=p.f;pvB.querySelectorAll('img').forEach(im=>im.addEventListener('click',()=>open(k,+im.dataset.i)));const i=keys.indexOf(k),nk=keys[(i+1)%keys.length];pvNext.href='#p-'+nk;pvNext.textContent=TX.next[l]+' → '+(PROJ[nk].t[l]||PROJ[nk].t.en);
+  pv.hidden=false;pv.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('pvX').focus()}
+ function closeP(){if(pv.hidden)return;pv.hidden=true;pvB.innerHTML='';document.body.style.overflow='';if(location.hash.startsWith('#p-'))history.replaceState(null,'',location.pathname+location.search+'#works');if(pvLast)pvLast.focus()}
+ function route(){const h=location.hash;if(h.startsWith('#p-'))openP(h.slice(3));else closeP()}
+ window.addEventListener('hashchange',route);route();
+ document.getElementById('pvX').onclick=closeP;
+ document.getElementById('pvCta').addEventListener('click',()=>{closeP();setTimeout(()=>document.getElementById('brief').scrollIntoView({behavior:'smooth'}),30)});
+ document.addEventListener('keydown',e=>{if(!pv.hidden&&e.key==='Escape'&&!document.querySelector('.lb.open'))closeP()});
+ // WhatsApp links
+ document.querySelectorAll('.wa').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const l=document.documentElement.lang||'en';const p=a.dataset.pkg;
+  const t={en:p?'Hello Beglinted Studio! I am interested in the '+p+' package.':'Hello Beglinted Studio! I would like to discuss a project.',es:p?'¡Hola, Beglinted Studio! Me interesa el paquete '+p+'.':'¡Hola, Beglinted Studio! Quiero hablar de un proyecto.',uk:p?'Вітаю, Beglinted Studio! Мене цікавить пакет '+p+'.':'Вітаю, Beglinted Studio! Хочу обговорити проєкт.'}[l];
+  window.open('https://wa.me/34607827001?text='+encodeURIComponent(t),'_blank','noopener')}));
+ // videos: autoplay muted when visible
+ const vids=document.querySelectorAll('.vid video');
+ vids.forEach(v=>{v.muted=true;v.loop=true;v.playsInline=true});
+ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){const p=v.play();if(p&&p.catch)p.catch(()=>{})}else v.pause()}),{threshold:.5});
+  vids.forEach(v=>vo.observe(v));
+ }
+ // reveal
+ const els=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  els.forEach(e=>io.observe(e));
+ }else els.forEach(e=>e.classList.add('in'));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Beglinted Studio — AI creative studio of Olena Dvornikova
+
+> Beglinted Studio is an AI creative studio led by AI creative director Olena Dvornikova. We create interior design visuals, fashion, jewelry, fragrance and product imagery, and video for brands. We work remotely with clients worldwide. Slogan: "If you're different, you can make a difference."
+
+## Services
+
+- **Interior design visuals**: Photorealistic interior design concepts for real rooms.
+- **Fashion and jewelry**: Campaign imagery with one consistent AI model across the whole series.
+- **Fragrance and product**: Product and still-life imagery that keeps the real product accurate.
+- **Video**: Short brand and product videos, including interior redesign clips.
+
+## Works on the site
+
+- Oliva: interior design (modern apartment concept)
+- Elia: interior design (classic apartment concept)
+- Fashion: personal concept
+- Jewelry: personal concept
+- Product: fragrance and product, personal concept
+- Video: short clips
+
+Interior projects are interior design concepts. Other series are personal concepts.
+
+## Contact
+
+- Website: https://beglinted.com/
+- Email: contact@beglinted.com
+- Instagram: https://www.instagram.com/beglinted_studio
+- Languages of the site: English, Spanish
+- Location: works remotely worldwide
