@@ -204,6 +204,7 @@ html{scroll-behavior:smooth}section,[id]{scroll-margin-top:96px}
 .me2-art{display:block;width:100%;aspect-ratio:1450/803;height:auto;border-bottom:1px solid var(--text)}
 .me2-sig{left:8%;top:34%;font-size:4.4cqw}.me2-sig span:nth-child(2){padding-left:1.2em;color:var(--gold);font-size:.62em;margin-top:.3em}
 @media(max-width:640px){.me2-art{aspect-ratio:900/1004;margin-top:70px}.me2-sig{left:2%;top:0;font-size:8.6cqw}}
+img,video,picture{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Beglinted Studio", "url": "https://beglinted.com/", "image": "https://beglinted.com/img/og-light.jpg", "logo": "https://beglinted.com/img/logo-b.png", "description": "Beglinted Studio is an AI creative studio led by AI creative director Olena Dvornikova. We create interior design visuals, fashion, jewelry, fragrance and product imagery, and video for brands. We work remotely with clients worldwide.", "slogan": "If you're different, you can make a difference.", "email": "contact@beglinted.com", "sameAs": ["https://www.instagram.com/beglinted_studio"], "areaServed": ["Spain", "Europe", "Worldwide"], "knowsLanguage": ["en", "es", "uk", "de", "ru"], "founder": {"@type": "Person", "name": "Olena Dvornikova", "jobTitle": "AI Creative Director", "image": "https://beglinted.com/img/olena-dvornikova.webp"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "AI creative services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Interior design visuals", "description": "Photorealistic interior design concepts for real rooms."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fashion and jewelry", "description": "Campaign imagery with one consistent AI model across the whole series."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fragrance and product", "description": "Product and still-life imagery that keeps the real product accurate."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video", "description": "Short brand, product and food videos."}}]}}</script>
 </head>
@@ -240,7 +241,7 @@ html{scroll-behavior:smooth}section,[id]{scroll-margin-top:96px}
 </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Beglinted Studio</span><span class="fs">If you're different, you can make a difference.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Beglinted Studio. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span></span><span class="fs">If you're different, you can make a difference.</span></div></footer>
 
 <div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle" hidden>
  <div class="pv-bar"><div><span class="mono pn" id="pvNiche"></span><h2 class="pv-title" id="pvTitle"></h2></div><button class="pv-x" id="pvX" aria-label="Close">×</button></div>
@@ -251,7 +252,7 @@ html{scroll-behavior:smooth}section,[id]{scroll-margin-top:96px}
  <button class="x" aria-label="Close">×</button>
  <button class="nav prev" aria-label="Previous">←</button>
  <img alt="Enlarged work">
- <video class="lbv" controls playsinline loop hidden></video>
+ <video class="lbv" controls controlslist="nodownload noremoteplayback" disablepictureinpicture playsinline loop hidden></video>
  <button class="nav next" aria-label="Next">→</button>
  <div class="cap mono"></div>
  <div class="count mono"></div>
@@ -317,7 +318,7 @@ const PROJ={};
  const TX={next:{en:'Next project',es:'Siguiente proyecto'},frames:{en:'frames',es:'imágenes'}};
  function openP(k){const p=PROJ[k];if(!p)return;if(pv.hidden)pvLast=document.activeElement;
   const l=L();pvT.textContent=p.t[l]||p.t.en;const nc=NN[p.n];pvN.textContent=nc?nc.textContent:'';
-  let h='';if(p.v)h+='<video src="'+p.v.src+'" poster="'+p.v.poster+'" controls playsinline muted loop autoplay preload="metadata"></video>';
+  let h='';if(p.v)h+='<video src="'+p.v.src+'" poster="'+p.v.poster+'" controls controlslist="nodownload noremoteplayback" disablepictureinpicture playsinline muted loop autoplay preload="metadata"></video>';
   p.f.forEach((f,i)=>{h+='<img src="'+f.src+'" alt="'+f.alt.replace(/"/g,'&quot;')+'" data-i="'+i+'"'+(i>1?' loading="lazy"':'')+' decoding="async">'});
   pvB.innerHTML=h;LB[k]=p.f;pvB.querySelectorAll('img').forEach(im=>im.addEventListener('click',()=>open(k,+im.dataset.i)));const i=keys.indexOf(k),nk=keys[(i+1)%keys.length];pvNext.href='#p-'+nk;pvNext.textContent=TX.next[l]+' → '+(PROJ[nk].t[l]||PROJ[nk].t.en);
   pv.hidden=false;pv.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('pvX').focus()}
@@ -346,5 +347,6 @@ const PROJ={};
  }else els.forEach(e=>e.classList.add('in'));
 })();
 </script>
+<script>(function(){var q='img,video,picture,.lb,.lbv';document.addEventListener('contextmenu',function(e){if(e.target.closest&&e.target.closest(q))e.preventDefault();});document.addEventListener('dragstart',function(e){if(e.target.closest&&e.target.closest(q))e.preventDefault();});})();</script>
 </body>
 </html>
